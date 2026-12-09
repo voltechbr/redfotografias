@@ -1,0 +1,14 @@
+/* RED · Tela de carregamento minimalista: logo + barra de progresso real.
+   Independente do resto do site; só aparece com <html class="intro-on">. */
+.intro{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;flex-direction:column;gap:30px;background:#050505}
+html.intro-on .intro{display:flex}
+.intro__logo{width:clamp(76px,11vw,104px);height:auto;aspect-ratio:1;opacity:0;animation:intro-in .45s .05s ease-out forwards}
+.intro__bar{width:clamp(128px,20vw,176px);height:2px;background:rgba(255,255,255,.1);border-radius:2px;overflow:hidden;opacity:0;animation:intro-in .45s .15s ease-out forwards}
+.intro__bar i{display:block;height:100%;background:var(--red,#e10f21);border-radius:2px;transform-origin:left center;transform:scaleX(0);will-change:transform}
+.intro.is-leaving{opacity:0;transition:opacity .42s cubic-bezier(.4,0,.2,1);pointer-events:none}
+.intro.is-leaving .intro__logo{transform:scale(1.04);transition:transform .42s cubic-bezier(.4,0,.2,1)}
+@keyframes intro-in{to{opacity:1}}
+@media (prefers-reduced-motion:reduce){
+  .intro__logo,.intro__bar{animation-duration:.01s;animation-delay:0s}
+  .intro.is-leaving{transition-duration:.15s}.intro.is-leaving .intro__logo{transform:none}
+}

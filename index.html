@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>RED Fotografia Esportiva</title>
+  <meta name="description" content="RED Fotografia Esportiva: fotografia e cobertura de eventos esportivos.">
+  <meta name="theme-color" content="#050505">
+  <script src="assets/js/00-flag-js.js"></script>
+  <script>
+    /* Tela de carregamento RED: só na entrada (1x por sessão) */
+    (function(){var d=document.documentElement;try{if(sessionStorage.getItem('red-intro'))return}catch(e){}
+    d.classList.add('intro-on');setTimeout(function(){d.classList.remove('intro-on')},8000)})();
+  </script>
+
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/logo-red.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Big+Shoulders+Display:wght@700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/intro.css">
+</head>
+<body>
+  <!-- ============ TELA DE CARREGAMENTO ============ -->
+  <div class="intro" data-intro role="status" aria-label="Carregando">
+    <img class="intro__logo" src="assets/img/logo-red.png" alt="RED" width="192" height="192" decoding="async" fetchpriority="high">
+    <div class="intro__bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+  </div>
+  <script src="assets/js/intro.js"></script>
+
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ============ CABEÇALHO ============ -->
+  <header class="site-header" data-header>
+    <div class="site-header__inner container">
+      <a class="brand" href="#inicio" aria-label="RED Fotografia Esportiva, início">
+        <img class="brand__logo" src="assets/img/logo-red.png" alt="" width="48" height="48">
+        <span class="brand__text">
+          <span class="brand__name">RED</span>
+          <span class="brand__tag">Fotografia Esportiva</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="menu" aria-label="Navegação principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#inicio"    data-nav><span class="nav__num">01</span>Início</a></li>
+          <li><a class="nav__link" href="#portfolio" data-nav><span class="nav__num">02</span>Portfólio</a></li>
+          <li><a class="nav__link" href="#eventos"   data-nav><span class="nav__num">03</span>Eventos</a></li>
+          <li><a class="nav__link" href="#sobre"     data-nav><span class="nav__num">04</span>Sobre</a></li>
+          <li><a class="nav__link" href="#contato"   data-nav><span class="nav__num">05</span>Contato</a></li>
+        </ul>
+        <a class="btn btn--primary nav__cta" href="#contato">Solicitar cobertura</a>
+      </nav>
+
+      <button class="burger" type="button" aria-expanded="false" aria-controls="menu" data-burger>
+        <span class="burger__label">Menu</span>
+        <span class="burger__bars" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio" data-section data-hero>
+      <div class="hero__bg" aria-hidden="true"></div>
+
+      <div class="stage" data-stage>
+        <figure class="shot shot--time" style="--i:4">
+          <div class="shot__in"><div class="shot__frame">
+            <img src="assets/img/foto-03.jpg" width="770" height="484" alt="Time campeão posando com o troféu no gramado" draggable="false">
+          </div></div>
+        </figure>
+        <figure class="shot shot--boxe" style="--i:2">
+          <div class="shot__in"><div class="shot__frame">
+            <img src="assets/img/foto-04.jpg" width="332" height="438" alt="Jovem lutador de boxe com as luvas em guarda" draggable="false">
+          </div></div>
+        </figure>
+        <figure class="shot shot--crianca" style="--i:3">
+          <div class="shot__in"><div class="shot__frame">
+            <img src="assets/img/foto-05.jpg" width="329" height="466" alt="Menino de uniforme azul apontando para cima" draggable="false">
+          </div></div>
+        </figure>
+        <figure class="shot shot--muaythai" style="--i:1">
+          <div class="shot__in"><div class="shot__frame">
+            <img src="assets/img/foto-06.jpg" width="514" height="728" alt="Lutadora de muay thai desferindo um golpe" draggable="false">
+          </div></div>
+        </figure>
+        <figure class="shot shot--trofeus" style="--i:5">
+          <div class="shot__in"><div class="shot__frame">
+            <img src="assets/img/foto-07.jpg" width="468" height="627" alt="Troféus de campeão em quadra de grama sintética" draggable="false">
+          </div></div>
+        </figure>
+        <figure class="shot shot--comemoracao" style="--i:6">
+          <div class="shot__in"><div class="shot__frame">
+            <img src="assets/img/foto-08.jpg" width="534" height="520" alt="Time comemorando o título com o troféu erguido" draggable="false">
+          </div></div>
+        </figure>
+
+        <!-- Câmera DSLR 3D (WebGL) -->
+        <div class="cam-wrap" data-cam-wrap aria-hidden="true">
+          <div class="cam" data-cam><div class="rig" data-rig></div></div>
+        </div>
+      </div>
+
+      <div class="hero__frame" aria-hidden="true">
+        <i class="vf vf--tl"></i><i class="vf vf--tr"></i><i class="vf vf--bl"></i><i class="vf vf--br"></i>
+      </div>
+
+      <div class="hero__content container">
+        <p class="eyebrow reveal">Fotografia esportiva</p>
+        <h1 class="hero__title" aria-label="Se jogou, tá aqui.">
+          <span class="line" aria-hidden="true"><span class="line__in">Se jogou,</span></span>
+          <span class="line" aria-hidden="true"><span class="line__in"><em>Tá aqui.</em></span></span>
+        </h1>
+      </div>
+
+      <button class="hero__shutter" type="button" data-shutter>
+        <i aria-hidden="true"></i>
+        <span class="hint-d">Clique para disparar</span>
+        <span class="hint-m">Toque para disparar</span>
+      </button>
+
+      <div class="flash" data-flash aria-hidden="true"></div>
+    </section>
+
+    <!-- ============ SEÇÕES (reservadas para as próximas etapas) ============ -->
+    <section class="section" id="portfolio" data-section aria-label="Portfólio">
+      <div class="pf-hud" data-pf-hud aria-hidden="true"><span data-pf-ch>Portfólio</span><i><b data-pf-bar></b></i></div>
+
+      <!-- ABERTURA -->
+      <div class="pf-intro pf-scene" data-ch="Portfólio">
+        <div class="pf-wrap">
+          <p class="eyebrow pf-up">02 / Portfólio</p>
+          <h2 class="pf-title"><span class="pf-ln"><span style="--d:0s">Cada esporte</span></span><span class="pf-ln"><span style="--d:0.12s">tem seu <em>momento.</em></span></span></h2>
+          <p class="pf-intro__txt pf-up" style="--d:.4s">Fotografias que contam o jogo por inteiro: o gesto, a emoção e o instante que não volta.</p>
+          <span class="pf-cue pf-up" style="--d:.6s" aria-hidden="true"><i></i>Role para entrar no jogo</span>
+        </div>
+      </div>
+
+      <!-- CAPÍTULO 1 · FUTEBOL -->
+      <div class="pf-chapter" data-pf-chapter>
+        <div class="pf-ghost" aria-hidden="true"><span>Futebol</span></div>
+
+        <article class="pf-scene pf-s1" data-ch="01 Futebol">
+          <div class="pf-wrap pf-grid">
+            <div class="pf-s1__img pf-duo"><div class="pf-pos" data-par=".10"><div class="pf-mv"><figure class="pf-photo pf-tilt-l" style="--ar:0.6022"><div class="pf-photo__clip"><div class="pf-photo__par"><img src="assets/img/foto-09.jpg" width="280" height="465" alt="Menino de uniforme azul rindo com os dedos apontados para cima" draggable="false"></div></div></figure></div></div><div class="pf-pos pf-duo__b" data-par=".24"><div class="pf-mv"><figure class="pf-photo pf-tilt-r" style="--ar:0.6905"><div class="pf-photo__clip"><div class="pf-photo__par"><img src="assets/img/foto-10.jpg" width="319" height="462" alt="Menino de uniforme azul sorrindo e apontando para cima" draggable="false"></div></div></figure></div></div></div>
+            <div class="pf-pos pf-s1__txt" data-par="-.05"><div class="pf-mv pf-txt">
+              <p class="pf-kick pf-up">01 — Futebol</p>
+              <h3 class="pf-h"><span class="pf-ln"><span style="--d:0.1s">O futuro</span></span><span class="pf-ln"><span style="--d:0.2s">do jogo.</span></span></h3>
+              <p class="pf-p pf-up" style="--d:.45s">Começa pequeno e já chega com a camisa do time.</p>
+            </div></div>
+          </div>
+        </article>
+
+        <article class="pf-scene pf-s9" data-ch="01 Futebol">
+          <div class="pf-wrap pf-grid">
+            <div class="pf-pos pf-s9__txt" data-par="-.08"><div class="pf-mv pf-txt">
+              <p class="pf-kick pf-up">02 — Time</p>
+              <h3 class="pf-h pf-h--sm"><span class="pf-ln"><span style="--d:0.1s">Um grupo,</span></span><span class="pf-ln"><span style="--d:0.2s">uma só <em>história.</em></span></span></h3>
+              <p class="pf-p pf-up" style="--d:.45s">O retrato que fica depois do apito final.</p>
+            </div></div>
+            <div class="pf-pos pf-s9__img" data-par=".08"><div class="pf-mv"><figure class="pf-photo pf-landscape" style="--ar:1.6017"><div class="pf-photo__clip"><div class="pf-photo__par"><img src="assets/img/foto-11.jpg" width="764" height="477" alt="Time posando em campo com a taça e medalhas no pescoço" draggable="false"></div></div></figure></div></div>
+          </div>
+        </article>
+
+        <article class="pf-scene pf-s3" data-ch="01 Futebol">
+          <div class="pf-wrap pf-grid">
+            <div class="pf-pos pf-s3__a" data-par=".06"><div class="pf-mv"><figure class="pf-photo" style="--ar:0.8214"><div class="pf-photo__clip"><div class="pf-photo__par"><img src="assets/img/foto-12.jpg" width="598" height="728" alt="Menina com camisa 10 da seleção brasileira fazendo careta em fundo azul" draggable="false"></div></div></figure></div></div>
+            <div class="pf-pos pf-s3__txt" data-par="-.04"><div class="pf-mv pf-txt">
+              <p class="pf-kick pf-up">03 — Alegria</p>
+              <h3 class="pf-h pf-h--sm"><span class="pf-ln"><span style="--d:0.1s">Camisa 10,</span></span><span class="pf-ln"><span style="--d:0.2s"><em>sorriso 10.</em></span></span></h3>
+              <p class="pf-p pf-up" style="--d:.45s">Nem todo registro é sério. Alguns são pura diversão.</p>
+            </div></div>
+            <div class="pf-pos pf-s3__b" data-par=".08"><div class="pf-mv"><figure class="pf-photo" style="--ar:0.9869;--h:clamp(260px,42vh,430px)"><div class="pf-photo__clip"><div class="pf-photo__par"><img src="assets/img/foto-13.jpg" width="529" height="536" alt="Menino de camisa amarela da seleção brasileira segurando a bola em fundo amarelo" draggable="false"></div></div></figure></div></div>
+          </div>
+        </article>
+
+        <article class="pf-scene pf-s2" data-ch="01 Futebol">
+          <div class="pf-wrap pf-grid">
+            <div class="pf-pos pf-s2__txt" data-par="-.08"><div class="pf-mv pf-txt">
+              <p class="pf-kick pf-up">04 — Comemoração</p>
+              <h3 class="pf-h pf-h--over"><span class="pf-ln"><span style="--d:0.1s">O grito</span></span><span class="pf-ln"><span style="--d:0.2s"><em>do título.</em></span></span></h3>
+              <p class="pf-p pf-up" style="--d:.45s">Quando o apito termina, a festa começa.</p>
+            </div></div>
+            <div class="pf-pos pf-s2__img pf-s2__img--wide" data-par=".14"><div class="pf-mv"><figure class="pf-photo " style="--ar:1.0019;--h:clamp(340px,64vh,620px)"><div class="pf-photo__clip"><div class="pf-photo__par"><img src="assets/img/foto-14.jpg" width="528" height="527" alt="Jogadores comemorando e erguendo o troféu em meio a respingos de água" draggable="false"></div></div></figure></div></div>
+          </div>
+        </article>
+
+        <article class="pf-scene pf-s4" data-ch="01 Futebol">
+          <div class="pf-wrap pf-s4__in">
+            <div class="pf-pos" data-par=".05"><div class="pf-mv"><figure class="pf-photo" style="--ar:0.7876;--h:clamp(340px,64vh,580px)"><div class="pf-photo__clip"><div class="pf-photo__par"><img src="assets/img/foto-15.jpg" width="356" height="452" alt="Escudo do Largados Esporte Clube bordado na camisa" draggable="false"></div></div></figure></div></div>
+            <div class="pf-txt pf-s4__txt">
+              <p class="pf-kick pf-up">05 — Detalhe</p>
+              <h3 class="pf-h pf-h--sm"><span class="pf-ln"><span style="--d:0.1s">O orgulho está</span></span><span class="pf-ln"><span style="--d:0.2s">nos <em>detalhes.</em></span></span></h3>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="pf-break" data-pf-break data-ch="02 Lutas"><div class="pf-break__in"><h3 class="pf-sr">Lutas</h3><span class="pf-bk pf-bk--a" aria-hidden="true" style="--fs:17vw">Futebol</span><span class="pf-bk pf-bk--b" aria-hidden="true" style="--fs:21vw">Lutas</span><p class="pf-bk__sub">Do gramado ao ringue.</p><i class="pf-bk__line" aria-hidden="true"></i></div></div>
+
+      <!-- CAPÍTULO 2 · LUTAS -->
+      <div class="pf-chapter" data-pf-chapter>
+        <div class="pf-ghost pf-ghost--r" aria-hidden="true"><span>Lutas</span></div>
+
+        <article class="pf-scene pf-s6" data-ch="02 Lutas">
+          <div class="pf-wrap pf-grid">
+            <div class="pf-pos pf-s6__img" data-par=".10"><div class="pf-mv"><figure class="pf-photo " style="--ar:0.7460;--h:clamp(340px,64vh,600px)"><div class="pf-photo__clip"><div class="pf-photo__par"><img src="assets/img/foto-16.jpg" width="326" height="437" alt="Jovem lutador de boxe com as luvas em guarda" draggable="false"></div></div></figure></div></div>
+            <div class="pf-pos pf-s6__txt" data-par="-.06"><div class="pf-mv pf-txt">
+              <p class="pf-kick pf-up">06 — Boxe</p>
+              <h3 class="pf-h pf-h--xl"><span class="pf-ln"><span style="--d:0.1s">Em</span></span><span class="pf-ln"><span style="--d:0.2s"><em>guarda.</em></span></span></h3>
+              <p class="pf-p pf-up" style="--d:.45s">Antes do golpe, a atenção.</p>
+            </div></div>
+          </div>
+        </article>
+
+        <article class="pf-scene pf-s7" data-ch="02 Lutas">
+          <div class="pf-wrap pf-grid">
+            <div class="pf-pos pf-s7__b" data-par=".07"><div class="pf-mv"><figure class="pf-photo " style="--ar:0.7024"><div class="pf-photo__clip"><div class="pf-photo__par"><img src="assets/img/foto-17.jpg" width="505" height="719" alt="Lutadora de muay thai em posição de defesa" draggable="false"></div></div></figure></div></div>
+            <div class="pf-pos pf-s7__txt" data-par="-.05"><div class="pf-mv pf-txt">
+              <p class="pf-kick pf-up">07 — Muay thai</p>
+              <h3 class="pf-h pf-h--sm"><span class="pf-ln"><span style="--d:0.1s">Preparo,</span></span><span class="pf-ln"><span style="--d:0.2s">golpe, <em>entrega.</em></span></span></h3>
+              <p class="pf-p pf-up" style="--d:.45s">Do cuidado antes da luta à força do movimento.</p>
+            </div></div>
+          </div>
+        </article>
+      </div>
+
+      <!-- ENCERRAMENTO -->
+      <div class="pf-epi pf-scene" data-ch="Portfólio">
+        <div class="pf-wrap">
+          <h3 class="pf-title pf-title--m"><span class="pf-ln"><span style="--d:0s">Seu jogo também</span></span><span class="pf-ln"><span style="--d:0.12s">pode <em>estar aqui.</em></span></span></h3>
+          <div class="pf-ctas pf-up" style="--d:.45s"><a class="pf-cta pf-cta--p" href="#eventos">Encontre suas fotos <span aria-hidden="true">→</span></a><a class="pf-cta" href="#contato">Solicitar cobertura</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="eventos" data-section>
+      <div class="container">
+        <p class="eyebrow">03 / Eventos</p>
+        <h2 class="section__title">Encontre suas fotos</h2>
+        <div class="bk">
+          <div class="bk__main">
+            <p class="bk__lead">Todos os álbuns da RED ficam no nosso perfil oficial na Banlek. Abra, escolha o evento e encontre o seu momento.</p>
+            <a class="btn btn--primary bk__cta" href="https://banlek.com/redfotografiaesportiva" target="_blank" rel="noopener" data-banlek>Abrir perfil na Banlek <span aria-hidden="true">↗</span></a>
+          </div>
+          <ol class="bk__steps">
+            <li><b>01</b><span>Abra o perfil da RED</span></li>
+            <li><b>02</b><span>Escolha o evento</span></li>
+            <li><b>03</b><span>Encontre suas fotos</span></li>
+          </ol>
+        </div>
+        <noscript><p class="finder__more">Veja todos os álbuns em <a href="https://banlek.com/redfotografiaesportiva" rel="noopener">banlek.com/redfotografiaesportiva</a>.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section" id="sobre" data-section aria-labelledby="sobre-titulo">
+      <!-- PARTE 1: SOBRE A RED -->
+      <div class="sb-part">
+        <div class="sb-wrap sb-red">
+          <div class="sb-copy" data-sb-group>
+            <p class="sb-label sb-r"><b>04</b> / Sobre a RED</p>
+            <h2 class="sb-slogan" id="sobre-titulo">
+              <span class="sb-mask"><span>Se jogou,</span></span>
+              <span class="sb-mask" style="--d:.15s"><span><em>tá aqui.</em></span></span>
+            </h2>
+            <p class="sb-lead sb-r" style="--d:.3s">A RED é fotografia esportiva feita para quem <strong>vive o jogo</strong>.</p>
+            <p class="sb-body sb-r" style="--d:.4s">Registramos momentos, emoções e histórias dentro do esporte: o gol, o golpe, a comemoração e tudo o que acontece entre um lance e outro. Se você jogou, o seu momento está aqui.</p>
+            <ul class="sb-tags sb-r" style="--d:.5s" aria-label="O que a RED registra">
+              <li>Momentos</li><li>Emoções</li><li>Histórias</li>
+            </ul>
+          </div>
+          <div class="sb-sheet" aria-label="Seleção de fotos da RED">
+            <figure class="sb-frame sb-f1 sb-r" style="--d:.1s"><img src="assets/img/foto-18.jpg" alt="Jogador de camisa preta e rosa em quadra, olhando para a câmera"><figcaption><span>Retrato</span><i>01</i></figcaption></figure>
+            <figure class="sb-frame sb-f2 sb-r" style="--d:.3s"><img src="assets/img/foto-19.jpg" alt="Menina de gorro nos ombros do pai, sorrindo na arquibancada"><figcaption><span>Torcida</span><i>02</i></figcaption></figure>
+            <figure class="sb-frame sb-f3 sb-r" style="--d:.5s"><img src="assets/img/foto-20.jpg" alt="Crianças de uniforme preto posando juntas em quadra"><figcaption><span>Time mirim</span><i>03</i></figcaption></figure>
+          </div>
+        </div>
+      </div>
+
+      <div class="sb-ticker" aria-hidden="true"><div>
+        <span>Se jogou</span><i>●</i><span>Tá aqui</span><i>●</i><span>Momentos</span><i>●</i><span>Emoções</span><i>●</i><span>Histórias</span><i>●</i>
+        <span>Se jogou</span><i>●</i><span>Tá aqui</span><i>●</i><span>Momentos</span><i>●</i><span>Emoções</span><i>●</i><span>Histórias</span><i>●</i>
+        <span>Se jogou</span><i>●</i><span>Tá aqui</span><i>●</i><span>Momentos</span><i>●</i><span>Emoções</span><i>●</i><span>Histórias</span><i>●</i>
+        <span>Se jogou</span><i>●</i><span>Tá aqui</span><i>●</i><span>Momentos</span><i>●</i><span>Emoções</span><i>●</i><span>Histórias</span><i>●</i>
+      </div></div>
+
+      <!-- PARTE 2: SOBRE O LUCAS -->
+      <div class="sb-part sb-lucas">
+        <div class="sb-bigname" aria-hidden="true">Lucas</div>
+        <div class="sb-wrap sb-who" data-sb-group>
+          <div class="sb-photo sb-r sb-left">
+            <div class="sb-photo-in">
+              <img src="assets/img/foto-21.jpg" alt="Lucas, fotógrafo da RED, sorrindo e segurando a câmera diante do rosto" width="1000" height="888">
+            </div>
+            <div class="sb-vf" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <span class="sb-rec">Por trás da lente</span>
+          </div>
+          <div class="sb-bio">
+            <p class="sb-label sb-r">Sobre o Lucas</p>
+            <h3 class="sb-name"><span class="sb-mask"><span>Por trás</span></span><span class="sb-mask" style="--d:.15s"><span>da <em>RED</em></span></span></h3>
+            <p class="sb-role sb-r" style="--d:.3s">Lucas · Responsável pela RED Fotografia Esportiva</p>
+            <p class="sb-quote sb-r" style="--d:.38s">Cada clique conta uma história.</p>
+            <p class="sb-text sb-r" style="--d:.46s">Apaixonado por registrar o esporte através de suas lentes, Lucas vai além de fotografar partidas: ele captura a emoção, a dedicação e aqueles momentos que merecem ser lembrados.</p>
+            <p class="sb-text sb-r" style="--d:.54s">Dentro e fora do jogo.</p>
+            <ul class="sb-sig sb-r" style="--d:.62s"><li>Emoção</li><li>Dedicação</li><li>Memória</li></ul>
+            <a class="sb-cta sb-r" style="--d:.7s" href="#contato">Fale com o Lucas <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contato" data-section>
+      <div class="container">
+        <p class="eyebrow">05 / Contato</p>
+        <h2 class="section__title book__title">Seu jogo merece<br><em>ser lembrado</em></h2>
+        <div class="book">
+          <div class="book__intro">
+            <p>A RED faz a cobertura fotográfica e audiovisual de eventos esportivos, para organizadores, equipes e atletas.</p>
+            <ul class="book__services">
+              <li><strong>Fotografia</strong>Lances, bastidores, comemorações e premiações.</li>
+              <li><strong>Audiovisual</strong>O ritmo e a emoção do evento em vídeo.</li>
+            </ul>
+            <figure class="book__photo"><img src="assets/img/foto-22.jpg" alt="Fotógrafo com colete de foto oficial fotografando em um estádio"></figure>
+          </div>
+
+          <form class="quote" data-quote novalidate>
+            <h3>Peça seu orçamento</h3>
+            <div class="field field--full">
+              <label for="q-nome">Nome</label>
+              <input id="q-nome" name="nome" autocomplete="name" required maxlength="80">
+            </div>
+            <div class="field field--full">
+              <label for="q-zap">Seu WhatsApp</label>
+              <input id="q-zap" name="whatsapp" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="(00) 00000-0000" required>
+            </div>
+            <div class="field">
+              <label for="q-tipo">Tipo de evento</label>
+              <select id="q-tipo" name="tipo" required>
+                <option value="">Selecione</option>
+                <option>Campeonato ou torneio</option>
+                <option>Jogo ou partida</option>
+                <option>Luta ou festival</option>
+                <option>Treino</option>
+                <option>Ensaio de atleta</option>
+                <option>Outro</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="q-mod">Modalidade</label>
+              <input id="q-mod" name="modalidade" list="q-mods" placeholder="Ex.: futebol" required maxlength="60">
+              <datalist id="q-mods"><option value="Futebol"><option value="Futsal"><option value="Boxe"><option value="Muay thai"></datalist>
+            </div>
+            <div class="field">
+              <label for="q-data">Data</label>
+              <input id="q-data" name="data" type="date" required>
+            </div>
+            <div class="field">
+              <label for="q-local">Local</label>
+              <input id="q-local" name="local" placeholder="Ginásio, campo, cidade" required maxlength="120">
+            </div>
+            <div class="field field--full">
+              <label for="q-info">Informações adicionais <span>(opcional)</span></label>
+              <textarea id="q-info" name="info" rows="3" maxlength="600"></textarea>
+            </div>
+            <button class="btn btn--primary field--full quote__send" type="submit">Enviar pelo WhatsApp</button>
+            <div class="quote__status field--full" data-status role="status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="finale" aria-labelledby="finale-titulo">
+      <div class="finale__strip" data-strip aria-hidden="true"><div class="finale__track"></div></div>
+      <div class="container finale__body">
+        <p class="eyebrow">Instagram</p>
+        <h2 class="finale__title" id="finale-titulo">Acompanhe cada lance</h2>
+        <p class="finale__text">Siga a RED e veja de perto os registros do esporte: o jogo, a luta e a comemoração.</p>
+        <a class="finale__handle" href="https://www.instagram.com/redfotografiaesportiva/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></svg><span>@redfotografia<wbr>esportiva</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__slogan">Se jogou, <em>tá aqui.</em></p>
+      <div class="footer__grid">
+        <a class="brand" href="#inicio" aria-label="RED Fotografia Esportiva, início">
+          <img class="brand__logo" src="assets/img/logo-red.png" alt="" width="48" height="48">
+          <span class="brand__text"><span class="brand__name">RED</span><span class="brand__tag">Fotografia Esportiva</span></span>
+        </a>
+        <nav aria-label="Navegação do rodapé">
+          <ul class="footer__nav">
+            <li><a href="#inicio">Início</a></li><li><a href="#portfolio">Portfólio</a></li><li><a href="#eventos">Eventos</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+        <ul class="footer__contact" data-contacts>
+          <li><a href="https://www.instagram.com/redfotografiaesportiva/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></svg>Instagram</a></li>
+        </ul>
+      </div>
+      <div class="footer__base">
+        <p>&copy; <span data-year>2026</span> RED Fotografia Esportiva</p>
+        <a href="#inicio">Voltar ao topo &#8593;</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" data-lightbox aria-label="Foto ampliada">
+    <button type="button" class="lightbox__btn lightbox__close" data-close aria-label="Fechar">&#10005;</button>
+    <button type="button" class="lightbox__btn lightbox__prev" data-prev aria-label="Foto anterior">&#8592;</button>
+    <figure><img data-lb-img alt=""><figcaption><span data-lb-title></span><span data-lb-count aria-live="polite"></span></figcaption></figure>
+    <button type="button" class="lightbox__btn lightbox__next" data-next aria-label="Próxima foto">&#8594;</button>
+  </dialog>
+
+  <!-- three.js (licença MIT) + modelo da câmera -->
+  <script src="assets/js/01-camera-3d.js"></script>
+  <script src="assets/js/02-site.js"></script>
+  <script src="assets/js/03-galeria.js"></script>
+    <script src="assets/js/04-contato-whatsapp.js"></script>
+  <script src="assets/js/05-faixa-final.js"></script>
+<script src="assets/js/06-sobre.js"></script>
+<script src="assets/js/07-portfolio.js"></script>
+</body>
+</html>
